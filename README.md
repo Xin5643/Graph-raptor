@@ -61,6 +61,21 @@ Compared to the original RAPTOR, this repository introduces the following archit
     OPENAI_API_KEY=sk-your-key-here
     ```
 
+## 📚 Datasets
+
+This project supports benchmarking on two primary long-context QA datasets.
+
+### 1. Qasper (Academic Papers)
+* **Full Name**: Quality Assurance for Scientific Papers
+* **Source**: [AllenAI Qasper on HuggingFace](https://huggingface.co/datasets/allenai/qasper)
+* **Automatic Download**: The `scripts/preprocess_qasper.py` script will attempt to automatically download the dataset using the HuggingFace `datasets` library.
+* **Manual Download**: If you encounter network issues, download `qasper-dev-v0.3.json` manually and place it in the `data/` directory.
+
+### 2. QuALITY (Long Stories & Articles)
+* **Full Name**: Question Answering with Long Input Texts, Yes!
+* **Official Website**: [QuALITY GitHub Repository](https://github.com/nyu-mll/quality)
+* **Preprocessing**: Ensure you have the raw data or use the `datasets` library. The logic is similar to Qasper but handles multiple-choice questions differently (see `preprocess_quality.py` if included in your scripts).
+
 ## 🚀 Usage
 
 We provide a complete experimental pipeline for the **Qasper** dataset (academic papers QA) as a demonstration.
