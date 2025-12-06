@@ -41,7 +41,7 @@ Compared to the original RAPTOR, this repository introduces the following archit
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/Graph-RAPTOR.git](https://github.com/your-username/Graph-RAPTOR.git)
+    git clone [https://github.com/Xin5643/Graph-raptor.git](https://github.com/Xin5643/Graph-raptor.git)
     cd Graph-RAPTOR
     ```
 
